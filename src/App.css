@@ -1,0 +1,11 @@
+.app-content{
+  padding: 40px;
+  text-align: center;
+}
+
+.footer{
+  background: linear-gradient(45deg, orange, rgb(240, 58, 58));
+  padding: 10px;
+  text-align: center;
+  margin-top: auto;
+}

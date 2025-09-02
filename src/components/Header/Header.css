@@ -1,0 +1,17 @@
+.header-container{
+    background: linear-gradient(45deg, orange, rgb(240, 58, 58));
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-nav{
+   display: flex;
+   gap: 20px;
+   list-style: none;
+   cursor: pointer;
+}
+
+  
+
